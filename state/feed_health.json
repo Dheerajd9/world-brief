@@ -1,7 +1,3 @@
 {
- "https://news.google.com/rss/search?q=site:france24.com+when:1d&hl=en-US&gl=US&ceid=US:en": 1,
- "https://news.google.com/rss/search?q=%22AI+regulation%22+OR+%22AI+jobs%22+OR+AGI+OR+%22AI+adoption%22+when:2d&hl=en-US&gl=US&ceid=US:en": 1,
- "https://news.google.com/rss/search?q=site:venturebeat.com+AI+when:1d&hl=en-US&gl=US&ceid=US:en": 1,
- "https://www.positive.news/feed/": 1,
- "https://blog.google/technology/ai/rss/": 1
+ "https://news.google.com/rss/search?q=site:anthropic.com+OR+Claude+Anthropic+when:1d&hl=en-US&gl=US&ceid=US:en": 1
 }
